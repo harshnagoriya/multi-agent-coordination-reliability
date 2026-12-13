@@ -1,0 +1,8 @@
+event,action,owner,no_progress,cycle,validated,finished
+1,delegate,C,1,0,1,0
+2,delegate,B,2,1,1,0
+3,delegate,C,3,1,1,0
+4,delegate,B,4,1,1,0
+5,reassign,D,0,0,1,0
+6,validate T2,D,0,0,2,0
+7,validate T3,D,0,0,3,1
